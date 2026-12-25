@@ -11,7 +11,6 @@ wheels/
 
 # Local secrets (python-dotenv / Google credentials)
 .env
-.env.*
-!.env.example
 credentials.json
-token.json
+node_modules/
+dashboard/dist/
